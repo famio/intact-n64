@@ -1,0 +1,13 @@
+target/
+.DS_Store
+
+# Test ROMs, dumps and copyrighted game data: never commit.
+.test-data
+*.z64
+*.v64
+*.n64
+*.sav
+*.eep
+*.sra
+*.fla
+*.mpk

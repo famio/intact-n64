@@ -1,0 +1,15 @@
+[package]
+name = "intact-n64"
+version.workspace = true
+edition.workspace = true
+repository.workspace = true
+description = "A Nintendo 64 emulator core"
+license = "MIT OR Apache-2.0"
+keywords = ["n64", "nintendo-64", "emulator", "mips"]
+categories = ["emulators"]
+rust-version = "1.97"
+readme = "README.md"
+
+[dependencies]
+intact-state = "0.1.0"
+intact-gb = "0.1.1"
